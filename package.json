@@ -48,7 +48,7 @@
     "@google/genai": "^2.21.0",
     "@neondatabase/serverless": "^1.1.0",
     "@reduxjs/toolkit": "^2.12.0",
-    "@sentry/nextjs": "^10.75.2",
+    "@sentry/nextjs": "^10.78.3",
     "@tailwindcss/postcss": "^4.3.3",
     "@types/d3-array": "3.2.2",
     "@types/d3-scale": "4.0.9",
@@ -135,9 +135,9 @@
     "prettier": "^3.9.9",
     "tsx": "^4.23.12",
     "typescript": "6.0.3",
-    "vercel": "^62.2.0",
+    "vercel": "^69.11.1",
     "vite-tsconfig-paths": "^6.1.1",
     "vitest": "4.1.11",
-    "ws": "^8.21.3"
+    "ws": "^8.23.4"
   }
 }
