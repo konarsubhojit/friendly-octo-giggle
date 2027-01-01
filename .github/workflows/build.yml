@@ -137,7 +137,7 @@ jobs:
       # sources such as src/proxy.ts and src/lib/search/** are intentionally NOT
       # excluded so the security perimeter stays covered and scanned.
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@v8
+        uses: SonarSource/sonarqube-scan-action@v9
         if: github.ref == 'refs/heads/develop' || github.base_ref == 'develop'
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
